@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:mungry_app/core/constans/app_colors.dart';
-import 'package:mungry_app/feature/home/home_view.dart';
+import 'package:mungry_app/core/constans/app_strings.dart';
+import 'package:mungry_app/feature/auth/view/signup_view.dart';
+
 
 class SplashView extends StatefulWidget {
   const SplashView({super.key});
@@ -17,16 +19,24 @@ class _SplashViewState extends State<SplashView> {
   @override
   void initState() {
     super.initState();
+  
 
-    Future.delayed(const Duration(milliseconds: 500), () {
+
+
+    Future.delayed(const Duration(milliseconds: 250), () {
       setState(() {
         _alignmenttext = Alignment.center;
         _alignmentimage = Alignment.center;
       });
     });
-    Future.delayed(Duration(seconds: 2),(){
-      Navigator.pushReplacement(context, MaterialPageRoute(builder:(context)=>HomeView() ));
+   
+    Future.delayed(const Duration(seconds: 2), () {
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (_) =>  SignupView()),
+      );
     });
+ 
   }
 
   @override
@@ -46,7 +56,7 @@ class _SplashViewState extends State<SplashView> {
                 'Hungry?',
                 style: TextStyle(
                   color: Colors.white,
-                  fontFamily: "LuckiestGuy",
+                  fontFamily: fontFamily,
                   fontWeight: FontWeight.w400,
                   fontSize: 65,
                 ),
@@ -57,7 +67,7 @@ class _SplashViewState extends State<SplashView> {
               duration: const Duration(milliseconds: 800),
               curve: Curves.easeInOut,
               alignment: _alignmentimage,
-              child: Image.asset('assets/images/image 1.png'),
+              child: Image.asset('assets/images/image_1.png'),
             ),
           ],
         ),
