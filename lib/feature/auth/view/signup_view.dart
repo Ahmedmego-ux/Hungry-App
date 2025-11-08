@@ -45,23 +45,18 @@ bool isActive=false;
             child: Center(child: Text('Sign in',style: TextStyle(fontSize: 30,color: maincolor,fontFamily:fontFamily ),)),
            ),
            Gap(15),
-           MouseRegion(
-            onEnter: (event) => setState(() {
-              isActive=true;
-            }),
-            onExit: (event) =>setState(() {
-              isActive=false;
-            }), 
-             child: GestureDetector(
-              onTap: () {
-                Navigator.push(context, MaterialPageRoute(builder: (context)=>LoginView()));
-              },
-              child: Text('already have account? log in',
-              style: TextStyle(fontSize: 20,
-              color:isActive==true?Colors.lightBlueAccent: Colors.white,fontFamily: fontFamily,
-              decoration: isActive? TextDecoration.underline : TextDecoration.none,
-              ),)),
-           )
+           GestureDetector(
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(builder: (context)=>LoginView()));
+            },
+            onTapDown: (_) => setState(() => isActive = true),
+            onTapCancel: () => setState(() => isActive = false),
+            onTapUp: (_) => setState(() => isActive = false),
+            child: Text('already have account? log in',
+            style: TextStyle(fontSize: 20,
+            color:isActive==true?Colors.lightBlueAccent: Colors.white,fontFamily: fontFamily,
+            decoration: isActive? TextDecoration.underline : TextDecoration.none,
+            ),))
           ],
         ),
       ),
