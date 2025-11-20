@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:mungry_app/core/constans/app_colors.dart';
 import 'package:mungry_app/core/constans/app_strings.dart';
-import 'package:mungry_app/feature/auth/view/signup_view.dart';
+import 'package:mungry_app/feature/auth/view/login_view.dart';
+
 
 
 class SplashView extends StatefulWidget {
@@ -20,9 +21,6 @@ class _SplashViewState extends State<SplashView> {
   void initState() {
     super.initState();
   
-
-
-
     Future.delayed(const Duration(milliseconds: 250), () {
       setState(() {
         _alignmenttext = Alignment.center;
@@ -33,10 +31,10 @@ class _SplashViewState extends State<SplashView> {
     Future.delayed(const Duration(seconds: 2), () {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (_) =>  SignupView()),
+        MaterialPageRoute(builder: (_) =>  LoginView()),
       );
     });
- 
+
   }
 
   @override
