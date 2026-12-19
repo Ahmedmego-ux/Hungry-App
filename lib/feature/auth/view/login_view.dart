@@ -37,11 +37,11 @@ class _LoginViewState extends State<LoginView> {
       if (user != null) {
         ScaffoldMessenger.of(
         context,
-      ).showSnackBar(SnackBar(content: Text('success login')));
+      ).showSnackBar(SnackBar(content: Text('Logged in successfully')));
         Navigator.push(context, MaterialPageRoute(builder: (_) => Root()));
       }
     } catch (e) {
-      String errormessage = ' erorr login';
+      String errormessage = 'Error while logging in';
       if (e is ApiErrors) {
         errormessage = e.message;
       }
@@ -75,7 +75,7 @@ class _LoginViewState extends State<LoginView> {
               Gap(8),
               Center(
                 child: Text(
-                  'welcome Back To Discover fast food',
+                  'Welcome back to discover fast food',
                   style: TextStyle(color: maincolor, fontSize: 18),
                 ),
               ),
@@ -154,7 +154,7 @@ class _LoginViewState extends State<LoginView> {
                             },
 
                             child: Custome_auth_buttom.CustomeButtom(
-                              progres: 'Go to creat Acount',
+                              progres: 'Create account',
                             ),
                           ),
                           Gap(30),
@@ -165,7 +165,7 @@ class _LoginViewState extends State<LoginView> {
                                 MaterialPageRoute(builder: (context) => Root()),
                               );
                             },
-                            child: CustomeText(text: 'Continuo as a guest ?'),
+                            child: CustomeText(text: 'Continue as guest'),
                           ),
                         ],
                       ),
