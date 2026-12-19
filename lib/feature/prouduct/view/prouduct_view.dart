@@ -27,9 +27,10 @@ class _ProuductViewState extends State<ProuductView> {
         ),
       ),
       body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.only(right: 5),
-          child: Column(
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.only(right: 5),
+            child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
@@ -42,7 +43,8 @@ class _ProuductViewState extends State<ProuductView> {
                     height: 250,
                   ),
 
-                  Padding(
+                  Expanded(
+                    child: Padding(
                     padding: const EdgeInsets.only(left: 10),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -63,6 +65,7 @@ class _ProuductViewState extends State<ProuductView> {
                       ],
                     ),
                   ),
+                  ),
                 ],
               ),
               Gap(40),
@@ -75,7 +78,7 @@ class _ProuductViewState extends State<ProuductView> {
               Gap(40),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 10),
-                child:CustomeText(text: 'side option',textStyle: TextStyle(color: maincolor),)
+                child:CustomeText(text: 'Side options',textStyle: TextStyle(color: maincolor),)
               ),
               Gap(20),
               ListItemTopics(circlecolor: Colors.red),
@@ -111,8 +114,8 @@ class _ProuductViewState extends State<ProuductView> {
             ],
           ),
         ),
+        ),
       ),
     );
   }
 }
-
