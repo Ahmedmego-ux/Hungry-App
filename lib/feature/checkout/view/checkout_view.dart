@@ -88,7 +88,7 @@ class _CheckoutViewState extends State<CheckoutView> {
                 ],
               ),
             ),
-            const Gap(40),
+            const Gap(16),
             CustomeText(
               text: 'Payment methods',
               textStyle: const TextStyle(
@@ -167,8 +167,10 @@ class _CheckoutViewState extends State<CheckoutView> {
 
                      },
                      ),
-                     CustomeText(text: 'Save card details for future payments',
-                     textStyle: TextStyle(color: Color(0xff3C2F2F),fontSize: 18),)
+                     Expanded(
+                       child: CustomeText(text: 'Save card details for future payments',
+                       textStyle: TextStyle(color: Color(0xff3C2F2F),fontSize: 18),),
+                     )
                 ],
               ),
               Spacer(flex: 2,),
@@ -181,5 +183,4 @@ class _CheckoutViewState extends State<CheckoutView> {
     );
   }
 }
-
 
