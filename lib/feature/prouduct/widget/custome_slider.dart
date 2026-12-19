@@ -27,7 +27,7 @@ final dynamic onchange;
                        
                         children: [
                          Text('🥶',style: TextStyle(fontSize: 20),),
-                        Gap(140),
+                        Spacer(),
                            Text('🌶️',style: TextStyle(fontSize: 20),),
 
                         ],
