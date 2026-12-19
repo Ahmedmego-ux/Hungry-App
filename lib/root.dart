@@ -70,11 +70,11 @@ class _RootState extends State<Root> {
         backgroundColor: Colors.transparent,
         items: [
          BottomNavigationBarItem(icon: Icon(Icons.home),label: 'Home'),
-          BottomNavigationBarItem(icon: Icon(CupertinoIcons.cart),label: 'prouduct'),
+          BottomNavigationBarItem(icon: Icon(CupertinoIcons.cart),label: 'Product'),
            BottomNavigationBarItem(icon: Icon(Icons.history),label: 'History'),
             BottomNavigationBarItem(icon: IconButton(onPressed: (){
               Navigator.push(context, MaterialPageRoute(builder: (context)=>ProfileView()));
-            }, icon: Icon(Icons.person)),label: 'profile'),
+            }, icon: Icon(Icons.person)),label: 'Profile'),
         ],
       )
       )
