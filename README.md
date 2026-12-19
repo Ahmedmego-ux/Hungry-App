@@ -1,16 +1,32 @@
-# mungry_app
+# Hungry App
 
-A new Flutter project.
+A food ordering app built in Flutter: sign in, browse products, add to cart, check out, and follow order history.
 
-## Getting Started
+## Tech
 
-This project is a starting point for a Flutter application.
+- Flutter / Dart
+- `dio` for REST API calls
+- `shared_preferences` for local storage
+- `flutter_svg` and `gap` for the UI
+- Feature-first folder structure
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+lib/feature/
+  auth/            # sign in / sign up
+  home/            # products list
+  prouduct/        # product details
+  cart/            # cart
+  checkout/        # checkout
+  orders_history/  # past orders
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+Built as a learning project to practise a full ordering flow end to end.
