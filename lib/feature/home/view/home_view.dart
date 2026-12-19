@@ -54,15 +54,22 @@ class _HomeViewState extends State<HomeView> {
                         shape: BoxShape.rectangle,
                       ),
       
-                      child: Image.asset(
-                        'assets/images/Mask_group.png',
-                        fit: BoxFit.contain,
+                      child: CircleAvatar(
+                        backgroundColor: maincolor,
+                        child: Text(
+                          'A',
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 26,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
                       ),
                     ),
                   ],
                 ),
                 Text(
-                  'hello, ahmed ',
+                  'Hello, Ahmed',
                   style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.w500,
@@ -107,4 +114,3 @@ class _HomeViewState extends State<HomeView> {
     );
   }
 }
-
