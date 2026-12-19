@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
 
 class TopicItem extends StatelessWidget {
-  const TopicItem({super.key, required this.circlecolor});
+  const TopicItem({super.key, required this.circlecolor, this.width = 100});
   final Color circlecolor;
+  final double width;
 
   @override
   Widget build(BuildContext context) {
     return Container(
       height: 120,
-      width: 100,
+      width: width,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.only(
           topLeft: Radius.circular(16),
