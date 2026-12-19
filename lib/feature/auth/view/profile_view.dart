@@ -39,7 +39,7 @@ class ProfileView extends StatelessWidget {
                           color: Colors.white
                         )
                       ),
-                      child: Image.asset('assets/images/Mask_group.png',height: 129,width: 126,fit: BoxFit.fill,)),
+                      child: SizedBox(height: 129, width: 126, child: Center(child: Text('A', style: TextStyle(color: maincolor, fontSize: 56, fontWeight: FontWeight.w700)))),),
                       Gap(30),
                       CustomeProfileTextField(labeltext: ' Name ', ),
                        Gap(25),
@@ -132,4 +132,3 @@ class ProfileView extends StatelessWidget {
     );
   }
 }
-
