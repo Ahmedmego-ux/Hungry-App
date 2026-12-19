@@ -41,7 +41,7 @@ bool _obscureText = true;
               Gap(130),
              Center(child: SvgPicture.asset('assets/images/Hungry_.svg')),
              Gap(8),
-             Center(child: Text('welcome Back To Discover fast food',style: TextStyle(color: Colors.white),)),
+             Center(child: Text('Welcome back to discover fast food',style: TextStyle(color: Colors.white),)),
              Gap(100),
              Expanded(
                child: Container(
@@ -78,7 +78,7 @@ bool _obscureText = true;
                                GestureDetector(
                   onTap: () {
                       if(_Formkey.currentState!.validate()){
-                        ScaffoldMessenger(child: SnackBar(content: Text('succes')),);
+                        ScaffoldMessenger(child: SnackBar(content: Text('Success')),);
                         Navigator.push(context, MaterialPageRoute(builder: (_)=>Root()));
                       }
                     },
@@ -103,6 +103,5 @@ bool _obscureText = true;
     );
   }
 }
-
 
 
