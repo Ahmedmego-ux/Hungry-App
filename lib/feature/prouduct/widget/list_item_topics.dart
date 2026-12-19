@@ -8,17 +8,28 @@ class ListItemTopics extends StatelessWidget {
 final Color circlecolor;
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
-     scrollDirection: Axis.horizontal,
-     child: Row(
-       children: List.generate(10, (index) {
-         return Padding(
-           padding: const EdgeInsets.symmetric(horizontal: 15),
-           child: TopicItem(circlecolor: circlecolor,),
-           
-         );
-       }),
-     ),
-                  );
+    const double outerPadding = 15;
+    const double gap = 12;
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final double itemWidth =
+            (constraints.maxWidth - outerPadding - gap * 2) / 3;
+        return SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.only(left: outerPadding),
+          child: Row(
+            children: List.generate(10, (index) {
+              return Padding(
+                padding: const EdgeInsets.only(right: gap),
+                child: TopicItem(
+                  circlecolor: circlecolor,
+                  width: itemWidth,
+                ),
+              );
+            }),
+          ),
+        );
+      },
+    );
   }
 }
