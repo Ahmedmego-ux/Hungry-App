@@ -13,7 +13,7 @@ class ListGridView extends StatelessWidget {
       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
         crossAxisSpacing: 8,
         mainAxisSpacing: 8,
-        childAspectRatio: 0.8,
+        childAspectRatio: 0.70,
         crossAxisCount: 2,
       ),
       itemCount: 10,
