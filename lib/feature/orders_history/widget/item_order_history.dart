@@ -41,8 +41,8 @@ class ItemOrderHistory extends StatelessWidget {
                    children: [
                     CustomeText(text:'Hamburger',textStyle: TextStyle(color: maincolor), ),
                     CustomeText(text:'Veggie Burger',textStyle: TextStyle(color: maincolor), ),
-                     CustomeText(text:'Qui : 3' ,textStyle: TextStyle(color: maincolor),),
-                      CustomeText(text:'price : 20\$' ,textStyle: TextStyle(color: maincolor),),
+                     CustomeText(text:'Qty : 3' ,textStyle: TextStyle(color: maincolor),),
+                      CustomeText(text:'Price : 20\$' ,textStyle: TextStyle(color: maincolor),),
                    ],
                  )
                  ]
